@@ -1,0 +1,121 @@
+2026-03-17 21:41:01 | INFO | Bot connecte en tant que Tuto Bot#6430 (id=1483169738015117543)
+2026-03-17 21:41:10 | INFO | [MESSAGE_USER_SENT] serveur=Serveur de CODE A. canal=général auteur=salerafiot contenu='hdhhd' suppression=aucune suppression planifiee
+2026-03-17 21:41:13 | INFO | [MESSAGE_USER_SENT] serveur=Serveur de CODE A. canal=général auteur=salerafiot contenu='!logs' suppression=aucune suppression planifiee
+2026-03-17 21:41:14 | INFO | [MESSAGE_BOT_SENT] serveur=Serveur de CODE A. canal=général auteur=Tuto Bot#6430 contenu="```text\n2026-03-17 21:41:01 | INFO | Bot connecte en tant que Tuto Bot#6430 (id=1483169738015117543)\n2026-03-17 21:41:10 | INFO | [MESSAGE_USER_SENT] serveur=Serveur de CODE A. canal=général auteur=salerafiot contenu='hdhhd' suppression=aucune suppression planifiee\n2026-03-17 21:41:13 | INFO | [MESSAGE_USER_SENT] serveur=Serveur de CODE A. canal=général auteur=salerafiot contenu='!logs' suppression=aucune suppression planifiee\n```" suppression=aucune suppression planifiee
+2026-03-17 21:45:39 | INFO | Bot connecte en tant que Tuto Bot#6430 (id=1483169738015117543)
+2026-03-17 21:46:17 | INFO | [MESSAGE_USER_SENT] serveur=Serveur de CODE A. canal=général auteur=salerafiot contenu='!logs' suppression=aucune suppression planifiee
+2026-03-17 21:46:30 | INFO | Bot connecte en tant que Tuto Bot#6430 (id=1483169738015117543)
+2026-03-17 21:46:38 | INFO | [MESSAGE_USER_SENT] serveur=Serveur de CODE A. canal=général auteur=salerafiot contenu='!logs' suppression=aucune suppression planifiee
+2026-03-17 21:47:59 | INFO | Bot connecte en tant que Tuto Bot#6430 (id=1483169738015117543)
+2026-03-17 21:48:02 | INFO | [MESSAGE_USER_SENT] serveur=Serveur de CODE A. canal=général auteur=salerafiot contenu='!logs' suppression=aucune suppression planifiee
+2026-03-17 21:50:09 | INFO | Bot connecte en tant que Tuto Bot#6430 (id=1483169738015117543)
+2026-03-17 21:50:13 | INFO | [MESSAGE_USER_SENT] serveur=Serveur de CODE A. canal=général auteur=salerafiot contenu='!logs' suppression=aucune suppression planifiee
+2026-03-17 21:50:13 | INFO | [MESSAGE_BOT_SENT] serveur=Serveur de CODE A. canal=général auteur=Tuto Bot#6430 contenu='Le bot a besoin des permissions `Gerer les salons`, `Voir les salons`, `Envoyer des messages` et `Integrer des liens`.' suppression=aucune suppression planifiee
+2026-03-17 21:50:23 | INFO | [MESSAGE_USER_SENT] serveur=Serveur de CODE A. canal=général auteur=salerafiot contenu='!logs' suppression=aucune suppression planifiee
+2026-03-17 21:50:24 | INFO | [MESSAGE_BOT_SENT] serveur=Serveur de CODE A. canal=général auteur=Tuto Bot#6430 contenu='<message sans texte>' suppression=aucune suppression planifiee
+2026-03-17 21:50:41 | INFO | [MESSAGE_DELETED] serveur=Serveur de CODE A. canal=général auteur=salerafiot contenu='!logs'
+2026-03-17 21:52:13 | INFO | Bot connecte en tant que Tuto Bot#6430 (id=1483169738015117543)
+2026-03-17 21:52:15 | INFO | [MESSAGE_USER_SENT] serveur=Serveur de CODE A. canal=général auteur=salerafiot contenu='caca' suppression=aucune suppression planifiee
+2026-03-17 21:52:19 | INFO | [MESSAGE_DELETED] serveur=Serveur de CODE A. canal=général auteur=salerafiot contenu='caca'
+2026-03-17 21:52:27 | INFO | [MESSAGE_USER_SENT] serveur=Serveur de CODE A. canal=général auteur=salerafiot contenu='!snipe' suppression=aucune suppression planifiee
+2026-03-17 21:52:27 | INFO | [MESSAGE_BOT_SENT] serveur=Serveur de CODE A. canal=général auteur=Tuto Bot#6430 contenu='<message sans texte>' suppression=aucune suppression planifiee
+2026-03-17 22:04:02 | INFO | Bot connecte en tant que Tuto Bot#6430 (id=1483169738015117543)
+2026-03-17 22:04:08 | INFO | [MESSAGE_USER_SENT] serveur=Serveur de CODE A. canal=général auteur=salerafiot contenu='!help' suppression=aucune suppression planifiee
+2026-03-17 22:04:09 | INFO | [MESSAGE_BOT_SENT] serveur=Serveur de CODE A. canal=général auteur=Tuto Bot#6430 contenu='<message sans texte>' suppression=aucune suppression planifiee
+2026-03-17 22:04:41 | INFO | [MESSAGE_USER_SENT] serveur=Serveur de CODE A. canal=général auteur=salerafiot contenu='!lock' suppression=aucune suppression planifiee
+2026-03-17 22:04:42 | INFO | [MESSAGE_BOT_SENT] serveur=Serveur de CODE A. canal=général auteur=Tuto Bot#6430 contenu='<#1483168979496472718> est maintenant verrouille.' suppression=aucune suppression planifiee
+2026-03-17 22:05:05 | INFO | [MESSAGE_USER_SENT] serveur=Serveur de CODE A. canal=général auteur=salerafiot contenu='!lock message-logs' suppression=aucune suppression planifiee
+2026-03-17 22:05:06 | INFO | [MESSAGE_BOT_SENT] serveur=Serveur de CODE A. canal=général auteur=Tuto Bot#6430 contenu='<#1483168979496472718> est maintenant verrouille.' suppression=aucune suppression planifiee
+2026-03-17 22:06:07 | INFO | [MESSAGE_USER_SENT] serveur=Serveur de CODE A. canal=général auteur=salerafiot contenu='!lock 1483568011876237423' suppression=aucune suppression planifiee
+2026-03-17 22:06:08 | INFO | [MESSAGE_BOT_SENT] serveur=Serveur de CODE A. canal=général auteur=Tuto Bot#6430 contenu='<#1483168979496472718> est maintenant verrouille.' suppression=aucune suppression planifiee
+2026-03-17 22:06:25 | INFO | [MESSAGE_USER_SENT] serveur=Serveur de CODE A. canal=général auteur=salerafiot contenu='!unlock' suppression=aucune suppression planifiee
+2026-03-17 22:06:26 | INFO | [MESSAGE_BOT_SENT] serveur=Serveur de CODE A. canal=général auteur=Tuto Bot#6430 contenu='<#1483168979496472718> est maintenant deverrouille.' suppression=aucune suppression planifiee
+2026-03-17 22:09:35 | INFO | Bot connecte en tant que Tuto Bot#6430 (id=1483169738015117543)
+2026-03-17 22:09:47 | INFO | [MESSAGE_USER_SENT] serveur=Serveur de CODE A. canal=général auteur=salerafiot contenu='!lock <#1483568011876237423>' suppression=aucune suppression planifiee
+2026-03-17 22:09:48 | INFO | [MESSAGE_BOT_SENT] serveur=Serveur de CODE A. canal=général auteur=Tuto Bot#6430 contenu='<#1483568011876237423> est maintenant verrouille.' suppression=aucune suppression planifiee
+2026-03-17 22:10:02 | INFO | [MESSAGE_USER_SENT] serveur=Serveur de CODE A. canal=général auteur=salerafiot contenu='!unlock <#1483568011876237423>' suppression=aucune suppression planifiee
+2026-03-17 22:10:04 | INFO | [MESSAGE_BOT_SENT] serveur=Serveur de CODE A. canal=général auteur=Tuto Bot#6430 contenu='<#1483568011876237423> est maintenant deverrouille.' suppression=aucune suppression planifiee
+2026-03-18 16:45:29 | INFO | Bot connecte en tant que Tuto Bot#6430 (id=1483169738015117543)
+2026-03-18 16:46:32 | INFO | [MESSAGE_USER_SENT] serveur=Serveur de CODE A. canal=général auteur=salerafiot contenu='!autorole bla bla' suppression=aucune suppression planifiee
+2026-03-18 16:46:33 | INFO | [MESSAGE_BOT_SENT] serveur=Serveur de CODE A. canal=général auteur=Tuto Bot#6430 contenu='Mentionne au moins un role. Exemple : `!autorole @Notif @Events`.' suppression=aucune suppression planifiee
+2026-03-18 16:46:48 | INFO | [MESSAGE_USER_SENT] serveur=Serveur de CODE A. canal=général auteur=salerafiot contenu='!autorole <@&1483853796915413053>' suppression=aucune suppression planifiee
+2026-03-18 16:46:49 | INFO | [AUTOROLE_CREATE] serveur=Serveur de CODE A. canal=général createur=salerafiot roles=['bla bla'] message_id=1483853995804987414
+2026-03-18 16:46:49 | INFO | [MESSAGE_BOT_SENT] serveur=Serveur de CODE A. canal=général auteur=Tuto Bot#6430 contenu="Panneau d'autorole cree dans <#1483168979496472718>." suppression=aucune suppression planifiee
+2026-03-18 16:46:57 | INFO | [AUTOROLE_ADD] serveur=Serveur de CODE A. membre=salerafiot role=bla bla
+2026-03-18 16:47:10 | INFO | [MESSAGE_USER_SENT] serveur=Serveur de CODE A. canal=général auteur=salerafiot contenu='!autorole @jfop' suppression=aucune suppression planifiee
+2026-03-18 16:47:11 | INFO | [MESSAGE_BOT_SENT] serveur=Serveur de CODE A. canal=général auteur=Tuto Bot#6430 contenu='Mentionne au moins un role. Exemple : `!autorole @Notif @Events`.' suppression=aucune suppression planifiee
+2026-03-18 16:50:27 | INFO | [MESSAGE_USER_SENT] serveur=Serveur de CODE A. canal=général auteur=salerafiot contenu='!autorole koi' suppression=aucune suppression planifiee
+2026-03-18 16:50:28 | INFO | [MESSAGE_BOT_SENT] serveur=Serveur de CODE A. canal=général auteur=Tuto Bot#6430 contenu='Mentionne au moins un role. Exemple : `!autorole @Notif @Events`.' suppression=aucune suppression planifiee
+2026-03-18 16:50:39 | INFO | [MESSAGE_USER_SENT] serveur=Serveur de CODE A. canal=général auteur=salerafiot contenu='!autorole @koi' suppression=aucune suppression planifiee
+2026-03-18 16:50:39 | INFO | [MESSAGE_BOT_SENT] serveur=Serveur de CODE A. canal=général auteur=Tuto Bot#6430 contenu='Mentionne au moins un role. Exemple : `!autorole @Notif @Events`.' suppression=aucune suppression planifiee
+2026-03-18 16:58:40 | INFO | [MESSAGE_USER_SENT] serveur=Serveur de CODE A. canal=général auteur=salerafiot contenu='!autorole "MOGGER" "CODE A."' suppression=aucune suppression planifiee
+2026-03-18 16:58:41 | INFO | [MESSAGE_BOT_SENT] serveur=Serveur de CODE A. canal=général auteur=Tuto Bot#6430 contenu='Mentionne au moins un role. Exemple : `!autorole @Notif @Events`.' suppression=aucune suppression planifiee
+2026-03-18 16:58:58 | INFO | [MESSAGE_USER_SENT] serveur=Serveur de CODE A. canal=général auteur=salerafiot contenu='!autorole "MOGGER" <@598810520027660306>' suppression=aucune suppression planifiee
+2026-03-18 16:58:58 | INFO | [MESSAGE_BOT_SENT] serveur=Serveur de CODE A. canal=général auteur=Tuto Bot#6430 contenu='Mentionne au moins un role. Exemple : `!autorole @Notif @Events`.' suppression=aucune suppression planifiee
+2026-03-18 17:00:55 | INFO | Bot connecte en tant que Tuto Bot#6430 (id=1483169738015117543) | build=2026-03-18 autorole-v2
+2026-03-18 17:01:11 | INFO | [MESSAGE_USER_SENT] serveur=Serveur de CODE A. canal=général auteur=salerafiot contenu='!autorole "MOGGER" "CODE A."' suppression=aucune suppression planifiee
+2026-03-18 17:01:13 | INFO | [MESSAGE_BOT_SENT] serveur=Serveur de CODE A. canal=général auteur=Tuto Bot#6430 contenu='Le role `MOGGER` a ete cree puis attribue a <@598810520027660306>.' suppression=aucune suppression planifiee
+2026-03-18 17:01:14 | INFO | [AUTOROLE_ASSIGN] serveur=Serveur de CODE A. createur=salerafiot membre=salerafiot role=MOGGER created=True
+2026-03-18 17:01:39 | INFO | [MESSAGE_USER_SENT] serveur=Serveur de CODE A. canal=général auteur=salerafiot contenu='!autorole "1M90" "CODE A."' suppression=aucune suppression planifiee
+2026-03-18 17:01:40 | INFO | [MESSAGE_BOT_SENT] serveur=Serveur de CODE A. canal=général auteur=Tuto Bot#6430 contenu='Le role `1M90` a ete cree puis attribue a <@598810520027660306>.' suppression=aucune suppression planifiee
+2026-03-18 17:01:41 | INFO | [AUTOROLE_ASSIGN] serveur=Serveur de CODE A. createur=salerafiot membre=salerafiot role=1M90 created=True
+2026-03-18 17:01:58 | INFO | [MESSAGE_USER_SENT] serveur=Serveur de CODE A. canal=général auteur=salerafiot contenu='!help' suppression=aucune suppression planifiee
+2026-03-18 17:01:59 | INFO | [MESSAGE_BOT_SENT] serveur=Serveur de CODE A. canal=général auteur=Tuto Bot#6430 contenu='<message sans texte>' suppression=aucune suppression planifiee
+2026-03-18 17:06:35 | INFO | Bot connecte en tant que Tuto Bot#6430 (id=1483169738015117543) | build=2026-03-18 autorole-v2
+2026-03-18 17:06:45 | INFO | [MESSAGE_USER_SENT] serveur=Serveur de CODE A. canal=général auteur=salerafiot contenu='!help' suppression=aucune suppression planifiee
+2026-03-18 17:06:45 | INFO | [MESSAGE_BOT_SENT] serveur=Serveur de CODE A. canal=général auteur=Tuto Bot#6430 contenu='<message sans texte>' suppression=aucune suppression planifiee
+2026-03-18 17:13:25 | INFO | [MESSAGE_USER_SENT] serveur=Serveur de CODE A. canal=général auteur=salerafiot contenu='aller aller' suppression=aucune suppression planifiee
+2026-03-18 17:16:36 | INFO | Bot connecte en tant que Tuto Bot#6430 (id=1483169738015117543) | build=2026-03-18 autorole-v2
+2026-03-18 17:16:44 | INFO | [MESSAGE_USER_SENT] serveur=Serveur de CODE A. canal=général auteur=salerafiot contenu='!help' suppression=aucune suppression planifiee
+2026-03-18 17:16:45 | INFO | [MESSAGE_BOT_SENT] serveur=Serveur de CODE A. canal=général auteur=Tuto Bot#6430 contenu='<message sans texte>' suppression=aucune suppression planifiee
+2026-03-18 17:16:54 | INFO | [MESSAGE_USER_SENT] serveur=Serveur de CODE A. canal=général auteur=salerafiot contenu='!ping' suppression=aucune suppression planifiee
+2026-03-18 17:16:54 | INFO | [MESSAGE_BOT_SENT] serveur=Serveur de CODE A. canal=général auteur=Tuto Bot#6430 contenu='<message sans texte>' suppression=aucune suppression planifiee
+2026-03-18 17:17:26 | INFO | [MESSAGE_USER_SENT] serveur=Serveur de CODE A. canal=général auteur=salerafiot contenu='!autorole "LDIKDK" "CODE A."' suppression=aucune suppression planifiee
+2026-03-18 17:17:27 | INFO | [MESSAGE_BOT_SENT] serveur=Serveur de CODE A. canal=général auteur=Tuto Bot#6430 contenu='<message sans texte>' suppression=aucune suppression planifiee
+2026-03-18 17:17:27 | INFO | [AUTOROLE_ASSIGN] serveur=Serveur de CODE A. createur=salerafiot membre=salerafiot role=LDIKDK created=True
+2026-03-18 17:20:49 | INFO | Bot connecte en tant que Tuto Bot#6430 (id=1483169738015117543) | build=2026-03-18 autorole-v2
+2026-03-18 17:21:03 | INFO | [MESSAGE_USER_SENT] serveur=Serveur de CODE A. canal=général auteur=salerafiot contenu='!autorole "JU" "CODE A."' suppression=aucune suppression planifiee
+2026-03-18 17:21:04 | INFO | [MESSAGE_BOT_SENT] serveur=Serveur de CODE A. canal=général auteur=Tuto Bot#6430 contenu='<message sans texte>' suppression=aucune suppression planifiee
+2026-03-18 17:21:04 | INFO | [AUTOROLE_ASSIGN] serveur=Serveur de CODE A. createur=salerafiot membre=salerafiot role=JU created=True
+2026-03-18 17:23:20 | INFO | Bot connecte en tant que Tuto Bot#6430 (id=1483169738015117543) | build=2026-03-18 autorole-v2
+2026-03-18 17:23:28 | INFO | [MESSAGE_USER_SENT] serveur=Serveur de CODE A. canal=général auteur=salerafiot contenu='!autorole "JUII" "CODE A."' suppression=aucune suppression planifiee
+2026-03-18 17:23:29 | INFO | [MESSAGE_BOT_SENT] serveur=Serveur de CODE A. canal=général auteur=Tuto Bot#6430 contenu='<message sans texte>' suppression=aucune suppression planifiee
+2026-03-18 17:23:30 | INFO | [AUTOROLE_ASSIGN] serveur=Serveur de CODE A. createur=salerafiot membre=salerafiot role=JUII created=True
+2026-03-18 17:28:58 | INFO | Bot connecte en tant que Tuto Bot#6430 (id=1483169738015117543) | build=2026-03-18 autorole-v2
+2026-03-18 20:56:11 | INFO | Bot connecte en tant que Tuto Bot#6430 (id=1483169738015117543) | build=2026-03-18 autorole-v2
+2026-03-18 20:56:32 | INFO | [MESSAGE_USER_SENT] serveur=Serveur de CODE A. canal=général auteur=salerafiot contenu='!autorole "ALLER" "z a i"' suppression=aucune suppression planifiee
+2026-03-18 20:56:33 | INFO | [MESSAGE_BOT_SENT] serveur=Serveur de CODE A. canal=général auteur=Tuto Bot#6430 contenu='<message sans texte>' suppression=aucune suppression planifiee
+2026-03-18 20:56:36 | INFO | [AUTOROLE_ASSIGN] serveur=Serveur de CODE A. createur=salerafiot membre=entendement role=ALLER created=True
+2026-03-18 20:59:47 | INFO | [VOICE_JOIN] serveur=Serveur de CODE A. membre=salerafiot salon=Général
+2026-03-18 20:59:53 | INFO | [VOICE_LEAVE] serveur=Serveur de CODE A. membre=salerafiot salon=Général
+2026-03-18 21:05:27 | INFO | [VOICE_JOIN] serveur=Serveur de CODE A. membre=salerafiot salon=TEST BRINGALL
+2026-03-18 21:05:29 | INFO | [VOICE_LEAVE] serveur=Serveur de CODE A. membre=salerafiot salon=TEST BRINGALL
+2026-03-18 21:17:40 | INFO | [MESSAGE_USER_SENT] serveur=Serveur de CODE A. canal=général auteur=salerafiot contenu='blabla' suppression=aucune suppression planifiee
+2026-03-18 21:17:54 | INFO | [MESSAGE_DELETED] serveur=Serveur de CODE A. canal=général auteur=salerafiot contenu='blabla'
+2026-03-18 21:18:03 | INFO | [MESSAGE_USER_SENT] serveur=Serveur de CODE A. canal=général auteur=entendement contenu='voc ?' suppression=aucune suppression planifiee
+2026-03-18 21:18:42 | INFO | [MESSAGE_USER_SENT] serveur=Serveur de CODE A. canal=général auteur=salerafiot contenu='dsl matteo va spawn' suppression=aucune suppression planifiee
+2026-03-18 21:20:02 | INFO | Bot connecté en tant que Tuto Bot#6430 (id=1483169738015117543) | build=2026-03-18 autorole-v2
+2026-03-18 21:20:05 | INFO | [VOICE_JOIN] serveur=Serveur de CODE A. membre=salerafiot salon=Général
+2026-03-18 21:20:06 | INFO | [VOICE_LEAVE] serveur=Serveur de CODE A. membre=salerafiot salon=Général
+2026-03-18 21:20:12 | INFO | [MESSAGE_USER_SENT] serveur=Serveur de CODE A. canal=général auteur=salerafiot contenu='fklfkl' suppression=aucune suppression planifiée
+2026-03-18 21:21:34 | INFO | Bot connecté en tant que Tuto Bot#6430 (id=1483169738015117543) | build=2026-03-18 autorole-v2
+2026-03-18 21:21:38 | INFO | [MESSAGE_USER_SENT] serveur=Serveur de CODE A. canal=général auteur=salerafiot contenu='grfgre' suppression=aucune suppression planifiée
+2026-03-18 21:21:47 | INFO | [MESSAGE_DELETED] serveur=Serveur de CODE A. canal=général auteur=salerafiot contenu='grfgre'
+2026-03-19 17:01:30 | INFO | Bot connecté en tant que Tuto Bot#6430 (id=1483169738015117543) | build=2026-03-18 autorole-v2
+2026-03-19 18:24:46 | INFO | Bot connecté en tant que Tuto Bot#6430 (id=1483169738015117543) | build=2026-03-18 autorole-v2
+2026-03-19 18:25:28 | INFO | [MESSAGE_BOT_SENT] serveur=Serveur de CODE A. canal=welcome auteur=Tuto Bot#6430 contenu='<message sans texte>' suppression=aucune suppression planifiée
+2026-03-20 20:44:20 | INFO | Bot connecté en tant que Tuto Bot#6430 (id=1483169738015117543) | build=2026-03-18 autorole-v2
+2026-03-20 20:44:20 | INFO | [MESSAGE_USER_SENT] serveur=Serveur de CODE A. canal=général auteur=salerafiot contenu='!help' suppression=aucune suppression planifiée
+2026-03-20 20:44:21 | INFO | [MESSAGE_BOT_SENT] serveur=Serveur de CODE A. canal=général auteur=Tuto Bot#6430 contenu='<message sans texte>' suppression=aucune suppression planifiée
+2026-03-20 20:46:26 | INFO | Bot connecté en tant que Tuto Bot#6430 (id=1483169738015117543) | build=2026-03-18 autorole-v2
+2026-03-20 20:46:28 | INFO | [MESSAGE_USER_SENT] serveur=Serveur de CODE A. canal=général auteur=salerafiot contenu='!help' suppression=aucune suppression planifiée
+2026-03-20 20:46:28 | INFO | [MESSAGE_BOT_SENT] serveur=Serveur de CODE A. canal=général auteur=Tuto Bot#6430 contenu='<message sans texte>' suppression=aucune suppression planifiée
+2026-03-20 20:57:37 | INFO | Bot connecté en tant que Tuto Bot#6430 (id=1483169738015117543) | build=2026-03-18 autorole-v2
+2026-03-20 20:57:51 | INFO | [MESSAGE_USER_SENT] serveur=Serveur de CODE A. canal=général auteur=salerafiot contenu='!help' suppression=aucune suppression planifiée
+2026-03-20 20:57:52 | INFO | [MESSAGE_BOT_SENT] serveur=Serveur de CODE A. canal=général auteur=Tuto Bot#6430 contenu='<message sans texte>' suppression=aucune suppression planifiée
+2026-03-23 18:55:14 | INFO | Bot connecté en tant que Tuto Bot#6430 (id=1483169738015117543) | build=2026-03-18 autorole-v2
+2026-03-23 18:57:58 | INFO | Bot connecté en tant que Tuto Bot#6430 (id=1483169738015117543) | build=2026-03-18 autorole-v2
+2026-03-23 18:58:41 | INFO | Bot connecté en tant que Tuto Bot#6430 (id=1483169738015117543) | build=2026-03-18 autorole-v2
+2026-03-23 19:03:01 | INFO | Bot connecté en tant que Tuto Bot#6430 (id=1483169738015117543) | build=2026-03-18 autorole-v2
+2026-03-23 19:06:35 | INFO | Bot connecté en tant que Tuto Bot#6430 (id=1483169738015117543) | build=2026-03-18 autorole-v2
+2026-03-23 19:09:58 | INFO | Bot connecté en tant que Be Mogged#6430 (id=1483169738015117543) | build=2026-03-18 autorole-v2
